@@ -1,4 +1,4 @@
-# Index setting and mapping
+# Settings and mapping
 
 Before creating our index in Elasticsearch, we can specify some settings and mappings as follows
 
