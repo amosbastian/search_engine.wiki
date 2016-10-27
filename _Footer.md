@@ -1,0 +1,1 @@
+[The assignment](http://nbviewer.jupyter.org/url/maartenmarx.nl/teaching/zoekmachines/Assignments/ASSIGNMENTS/AssignmentWeek8.ipynb)
